@@ -1,0 +1,61 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+
+# Maven
+target/
+!src/main/resources/static/uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment or local configuration
+*.env
+application-local.properties
+
+# Uploaded files (ignored if not tracked yet)
+uploads/images/
+uploads/prescriptions/
+
+# If you want to keep empty folders in Git
+!uploads/images/.gitkeep
+!uploads/prescriptions/.gitkeep
+
+# Logs and temporary files
+*.tmp
+*.bak
+
+# Multipart temp
+spring.servlet.multipart.location
